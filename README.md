@@ -6,7 +6,7 @@ This repository collects selected research reports, presentations and coursework
 
 ## Projects
 
-- **[LUNA — MSc thesis](LUNA-MSc-Thesis/)**: Silicon detector-array characterization, energy/efficiency calibration, experimental spectroscopy and background studies for the $^{27}$Al(p,$\alpha$)$^{24}$Mg reaction at LNGS.
+- **[LUNA — MSc thesis](LUNA-MSc-Thesis/)**: Silicon detector-array characterization, energy/efficiency calibration, experimental spectroscopy and background studies for the 27Al(p, a)24Mg reaction at LNGS.
 - **[HZDR — Medical imaging](HZDR-Medical-Imaging/)**: Research presentation about medical imaging formats, NIfTI support, ECAT conversion and validation in a C++/Qt library in the PET department.
 - **[CMS timing detector — LYSO:Ce / SiPM](CMS-Timing-Detector/)**: University laboratory report on scintillation light yield, scintillation time, timing/energy resolution and detector calibration.
 - **[Geant4 — Electromagnetic showers](Geant4-Simulation/)**: Coursework report investigating the energy deposition of electrons and photons and electromagnetic shower simulation.
