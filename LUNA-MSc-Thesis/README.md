@@ -10,7 +10,7 @@ My work focused on the characterization and calibration of a silicon detector ar
 
 ## Documents
 
-- [Master's thesis](Tesi Magistrale LUNA.pdf)
+- [Master's thesis](Tesi_Magistrale_LUNA.pdf)
 - [Thesis defense presentation](Presentazione_Tesi_Magistrale.pdf)
 
 **Note:** The thesis is based on research performed in a collaboration; confirm permission to make detailed experimental material public before changing this repository's visibility.
