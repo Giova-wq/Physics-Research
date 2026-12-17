@@ -1,6 +1,6 @@
 # LUNA — MSc Thesis
 
-**Characterization of a Charged-Particle Detection Array to study the $^{27}$Al(p,$\alpha$)$^{24}$Mg Reaction at LUNA Underground**
+**Characterization of a Charged-Particle Detection Array to study the 27Al(p,a)24Mg Reaction at LUNA Underground**
 
 Master's degree in Physics, Sapienza University of Rome, October 2026. Research performed within the LUNA collaboration at INFN Laboratori Nazionali del Gran Sasso.
 
